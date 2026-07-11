@@ -1,0 +1,25 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Frontend
+warehouse-management-system-frontent/node_modules/
+warehouse-management-system-frontent/dist/
+warehouse-management-system-frontent/.vite/
+
+# Backend
+warehouse-management-system-backend/target/
+warehouse-management-system-backend/*.log
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
